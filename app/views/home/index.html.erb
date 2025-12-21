@@ -1,1 +1,22 @@
-<%= @test %>
+
+<h1> List of all cars in inventory : </h1>
+<% @all_cars.each do |car| %>
+    <div> 
+        <b>Model:</b> <%= car.model %> <br/>
+        <b>year:</b> <%= car.year %> <br/>
+        <b>Color:</b> <%= car.color %> <br/>
+        <b>Is for selling?:</b> <%= car.is_selling %> <br/>
+    </div>  
+    <br/><br/>
+<% end %>    
+
+<h1> List of cars available for selling: </h1>
+<% @available_cars.each do |car| %>
+    <div> 
+        <b>Model:</b> <%= car.model %> <br/>
+        <b>year:</b> <%= car.year %> <br/>
+        <b>Color:</b> <%= car.color %> <br/>
+        <b>Is for selling?:</b> <%= car.is_selling %> <br/>
+    </div>  
+    <br/><br/>
+<% end %>    

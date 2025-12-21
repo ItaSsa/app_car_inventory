@@ -1,6 +1,7 @@
 class HomeController < ApplicationController
     def index
-        @test = 'Cars in inventory'
-        
+        @all_cars =Car.all
+
+        @available_cars= Car.where(is_selling:true)
     end 
 end
