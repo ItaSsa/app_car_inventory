@@ -1,5 +1,14 @@
+<h2>Create a new car:</h2>
+<%= form_with model: @car do |form| %>
+    <b>Model:</b> <%= form.text_field :model,placeholder:" Type Car Model" %> <br/>
+    <b>Year:</b> <%= form.number_field :year,placeholder:" Type Car Year" %> <br/>
+    <b>Color:</b> <%= form.text_field :color,placeholder:" Type Car Color" %><br/>
+    <b>Available for selling?:</b> <%= form.select :is_selling, [['Yes',true],['No',false]] %><br/>
+    <%= form.submit 'Save' %>
+<br/><br/>
+<% end %>
 
-<h1> List of all cars in inventory : </h1>
+<h2> List of all cars in inventory : </h2>
 <% @all_cars.each do |car| %>
     <div> 
         <b>Model:</b> <%= car.model %> <br/>
@@ -10,7 +19,7 @@
     <br/><br/>
 <% end %>    
 
-<h1> List of cars available for selling: </h1>
+<h2> List of cars available for selling: </h2>
 <% @available_cars.each do |car| %>
     <div> 
         <b>Model:</b> <%= car.model %> <br/>

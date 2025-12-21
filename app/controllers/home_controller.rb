@@ -3,5 +3,10 @@ class HomeController < ApplicationController
         @all_cars =Car.all
 
         @available_cars= Car.where(is_selling:true)
+
+        @car = Car.new
     end 
+
+    def create
+    end
 end

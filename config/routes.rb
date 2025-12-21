@@ -14,5 +14,8 @@ Rails.application.routes.draw do
 
   root "home#index"
 
+  #all routes for table car
+  resources :cars
+
   
 end
